@@ -1,0 +1,21 @@
+.card{
+    display: flex;
+    flex-direction: column;    
+    gap: 11px;
+    padding: 30px 20px;
+    width: 293px;
+    border-radius: 20px;
+    background-color: var(--color-black);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #11b0c889;
+}
+
+.card h3{
+    font-size: 25px;
+    text-align: center;
+    color: var(--color-light);
+}

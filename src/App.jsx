@@ -1,5 +1,6 @@
 import { Header } from "./components/Header"
 import { Main } from "./components/Main"
+import { SectionCharacters } from "./components/SectionCharacters"
 
 function App() {
 
@@ -7,7 +8,7 @@ function App() {
     <>
      <Header />
      <Main />
-
+    <SectionCharacters />
     </>
   )
 }
